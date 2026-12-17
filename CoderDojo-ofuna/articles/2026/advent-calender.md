@@ -22,9 +22,10 @@
 
 ## UIAPDuino拡張ボードを制作
 
-今年はCoderDojo向けにUIAPDuinoが提供され、申し込みを通して本体をいただく機会を得ました。それを活用し、LEDやブザー、サーボモーターを動かせる拡張ボードを制作しました。
+今年はCoderDojo向けに[UIAPDuino](https://www.uiap.jp/uiapduino/)が提供され、申し込みを通して本体をいただく機会を得ました。それを活用し、LEDやブザー、サーボモーターを動かせる拡張ボードを制作しました。
 
-また、CoderDojo和歌山のtarosayさんの協力もいただき、xcratchからUIAPDuinoを操作できる環境を整えています。この道場のベテランニンジャたちにも実際に触れてもらい、アイデアを試しながら制作を進めました。
+また、CoderDojo和歌山の[tarosayさん](https://github.com/tarosay)の協力で、[xcratch](https://github.com/xcratch)からUIAPDuinoを操作できる環境[scratch3-uiapduino](https://github.com/tarosay/scratch3-uiapduino)が整っています。この道場のベテランニンジャたちにも実際に触れてもらい、アイデアを試しながら制作を進めました。
+
+## 2026振り返って
 
 2026年は、対面、オンライン、そして実物を使ったものづくりを通じて、ニンジャ同士のつながりが広がった一年でした。来年も、ニンジャたちが気軽に相談し、つくり、発表できる場を続けていきたいと思います。
-
