@@ -23,6 +23,7 @@
 ## 活動報告
 
 - [2026年振り返り](./articles/2026/advent-calender.md)
+- [2023年アドベントカレンダー](./articles/2023/advent-calendar.md)
 
 ## フォルダー構成
 
@@ -30,6 +31,8 @@
 CoderDojo-ofuna/
 ├── README.md
 └── articles/
+    ├── 2023/
+    │   └── advent-calendar.md
     └── 2026/
         └── advent-calender.md
 ```
