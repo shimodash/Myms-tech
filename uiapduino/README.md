@@ -23,10 +23,35 @@ PlatformIO を使う場合は、プロジェクトルートに `platformio.ini` 
 
 ## フォルダ構成
 
-- `uiapduino/` - 本スケッチフォルダ（この README を含む）
-- ソースファイル（.ino / .cpp / .h） - 実際のスケッチ実装
-
-（必要に応じて、実際のソースファイル名やライブラリ依存をここに追記してください）
+```text
+uiapduino/
+├── README.md                         # このフォルダの説明
+├── VL53L0X_to_Buzzer_Scale/
+│   ├── VL53L0X_to_Buzzer_Scale.ino  # 距離センサーの値でブザー音階を演奏
+│   ├── Hid.cpp
+│   └── Hid.h
+├── demo_pikokey_hid_hw/
+│   ├── README.md                     # CH32V003 USB HIDキーボードデモ
+│   ├── pikokey.c
+│   ├── funconfig.h
+│   ├── usb_config.h
+│   ├── Makefile
+│   ├── uiap-button-Body.stl          # ボタン部品（3Dモデル）
+│   └── uiap-button-Body.3mf          # ボタン部品（3MF）
+├── uiap_joycon_servo_buzzer/
+│   ├── README.md                     # ジョイコンとサーボ・ブザー制御
+│   └── uiap_joycon_servo_buzzer.ino
+├── uiap_neopixel_scroll_text/
+│   ├── README.md                     # NeoPixelテキストスクロール表示
+│   └── uiap_neopixel_scroll_text.ino
+├── uiap_pistol/
+│   └── uiap_pistol.ino               # ボタン操作でピストル音とLED制御
+└── uiap_tone_game_servo/
+    ├── Readme.md                     # LED反応ゲーム
+    ├── uiap_tone_game_servo.ino
+    ├── pitches.h
+    └── uiapduino_tone_game.png
+```
 
 ## 使用上の注意
 
