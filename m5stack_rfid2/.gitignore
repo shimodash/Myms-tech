@@ -1,0 +1,7 @@
+build/
+.arduino-build-cache/
+*.bin
+*.elf
+*.map
+*.o
+*.d
